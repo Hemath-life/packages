@@ -1,0 +1,104 @@
+# Personal Finance Management System
+
+## Overview
+A comprehensive financial tracking system with dual interfaces (Admin Panel & User App) featuring Google authentication, multi-card management, and advanced filtering capabilities.
+
+## Core Features
+
+### 📊 Transaction Management
+- **Categories**: Create, modify, and delete expense/income categories
+- **Cards**: Manage multiple payment cards with transaction assignments
+- **Balance Tracking**: Real-time calculation of income, expenses, and remaining balance
+
+### 📈 Analytics & Reporting
+- **Weekly Analysis**: Per-card spending and income summaries
+- **Monthly Overview**: Comprehensive monthly financial statements
+- **Category Insights**: Detailed breakdown of spending patterns by category
+
+### 🔍 Advanced Filtering
+- **Time-based**: Filter by week, month, or custom date ranges
+- **Category-based**: View transactions grouped by spending categories
+- **Card-based**: Isolate transactions per payment method
+
+---
+
+## System Architecture
+
+### Applications
+
+
+#### **User Application**  
+- Personal transaction management
+- Individual financial summaries and insights
+- Customizable filtering and reporting views
+
+### Core Components
+
+#### **Card Management**
+- User can add multiple cards with:
+  - Card name (e.g., "Chase Credit", "Debit Card", "Cash")
+  - Initial amount/balance
+- Real-time balance tracking per card
+- Automatic deduction when transactions are created
+
+#### **Category Management**
+- Create custom expense/income categories
+- Category naming (e.g., "Food", "Transport", "Entertainment", "Salary")
+- Category-wise spending analysis
+
+#### **Transaction Management**
+- Create transactions with:
+  - Transaction name/description
+  - Card selection (which card to use)
+  - Category assignment
+  - Amount (automatically deducted from selected card)
+- Transaction history and tracking
+- Card balance updates in real-time
+
+### Core Packages
+
+#### **`apps/kasu`** (FE Application Layer)
+- User interface components and pages
+- State management and data fetching
+- User authentication and authorization
+- Component styling and theming
+- Similar UI patterns and components
+- UI from Packages/ui
+- APIs call from the Packages/apis
+
+#### **`packages/api`** (API call Layer)
+- FE API integration
+- Request/response handling
+- Error handling and retries
+
+
+#### **`ui`** (Presentation Layer)
+- Reusable component library
+- Consistent design system implementation
+- Responsive layouts for all devices
+
+#### **`packages/auth`** (Security Layer)
+
+
+---
+
+## Technical Implementation
+
+### Development Guidelines
+- **Architecture**: Microservices with modular package structure
+- **API Design**: RESTful principles with OpenAPI documentation
+- **UI/UX**: Component-driven development with design tokens
+- **Testing Strategy**: 
+  - Unit tests for business logic
+  - Integration tests for API endpoints
+  - E2E tests for critical user flows
+- **Security Best Practices**:
+  - Secure token storage
+  - HTTPS enforcement
+  - Input validation and sanitization
+
+### Data Flow
+```
+User → Authentication (Google OAuth) → Application (Admin/User) 
+     → API Gateway → Business Logic (money-repo) → Database
+```
