@@ -1,7 +1,19 @@
 {
     "name": "@repo/ui",
-    "private": true,
+    "private": false,
     "version": "0.1.0",
+    "description": "A comprehensive React UI component library",
+    "author": "Hemath",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Hemath-life/packages.git",
+        "directory": "packages/ui"
+    },
+    "keywords": ["react", "ui", "components", "design-system"],
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
     "type": "module",
     "sideEffects": false,
     "files": [
@@ -12,110 +24,113 @@
     },
     "exports": {
         ".": {
-            "types": "./dist/src/index.d.ts",
-            "default": "./src/index.ts"
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
         },
         "./components": {
-            "types": "./dist/src/components/index.d.ts",
-            "default": "./src/components/index.ts"
+            "types": "./dist/components/index.d.ts",
+            "import": "./dist/components/index.js"
         },
         "./components/ui": {
-            "types": "./dist/src/components/ui/index.d.ts",
-            "default": "./src/components/ui/index.ts"
+            "types": "./dist/components/ui/index.d.ts",
+            "import": "./dist/components/ui/index.js"
         },
         "./lib": {
-            "types": "./dist/src/lib/index.d.ts",
-            "default": "./src/lib/index.ts"
+            "types": "./dist/lib/index.d.ts",
+            "import": "./dist/lib/index.js"
         },
         "./components/*": {
-            "types": "./dist/src/components/*.d.ts",
-            "default": "./src/components/*"
+            "types": "./dist/components/*.d.ts",
+            "import": "./dist/components/*"
         },
         "./components/layouts/*": {
-            "types": "./dist/src/components/layouts/*.d.ts",
-            "default": "./src/components/layouts/*"
+            "types": "./dist/components/layouts/*.d.ts",
+            "import": "./dist/components/layouts/*"
         },
         "./components/layouts": {
-            "types": "./dist/src/components/layouts/index.d.ts",
-            "default": "./src/components/layouts/index.ts"
+            "types": "./dist/components/layouts/index.d.ts",
+            "import": "./dist/components/layouts/index.js"
         },
         "./components/layout": {
-            "types": "./dist/src/components/layout/index.d.ts",
-            "default": "./src/components/layout/index.ts"
+            "types": "./dist/components/layout/index.d.ts",
+            "import": "./dist/components/layout/index.js"
         },
         "./components/ui/*": {
-            "types": "./dist/src/components/ui/*.d.ts",
-            "default": "./src/components/ui/*"
+            "types": "./dist/components/ui/*.d.ts",
+            "import": "./dist/components/ui/*"
         },
         "./components/ui/custom/*": {
-            "types": "./dist/src/components/ui/custom/*.d.ts",
-            "default": "./src/components/ui/custom/*"
+            "types": "./dist/components/ui/custom/*.d.ts",
+            "import": "./dist/components/ui/custom/*"
         },
         "./header": {
-            "types": "./dist/src/header/index.d.ts",
-            "default": "./src/header/index.ts"
+            "types": "./dist/header/index.d.ts",
+            "import": "./dist/header/index.js"
         },
         "./layout": {
-            "types": "./dist/src/layout/index.d.ts",
-            "default": "./src/layout/index.ts"
+            "types": "./dist/layout/index.d.ts",
+            "import": "./dist/layout/index.js"
         },
         "./dialogs": {
-            "types": "./dist/src/dialogs/index.d.ts",
-            "default": "./src/dialogs/index.ts"
+            "types": "./dist/dialogs/index.d.ts",
+            "import": "./dist/dialogs/index.js"
         },
         "./forms": {
-            "types": "./dist/src/forms/index.d.ts",
-            "default": "./src/forms/index.ts"
+            "types": "./dist/forms/index.d.ts",
+            "import": "./dist/forms/index.js"
         },
         "./empty": {
-            "types": "./dist/src/empty/index.d.ts",
-            "default": "./src/empty/index.ts"
+            "types": "./dist/empty/index.d.ts",
+            "import": "./dist/empty/index.js"
         },
         "./loaders": {
-            "types": "./dist/src/loaders/index.d.ts",
-            "default": "./src/loaders/index.ts"
+            "types": "./dist/loaders/index.d.ts",
+            "import": "./dist/loaders/index.js"
         },
         "./errors": {
-            "types": "./dist/src/errors/index.d.ts",
-            "default": "./src/errors/index.ts"
+            "types": "./dist/errors/index.d.ts",
+            "import": "./dist/errors/index.js"
         },
         "./pages": {
-            "types": "./dist/src/pages/index.d.ts",
-            "default": "./src/pages/index.ts"
+            "types": "./dist/pages/index.d.ts",
+            "import": "./dist/pages/index.js"
         },
         "./common": {
-            "types": "./dist/src/common/index.d.ts",
-            "default": "./src/common/index.ts"
+            "types": "./dist/common/index.d.ts",
+            "import": "./dist/common/index.js"
         },
         "./common/i18n": {
-            "types": "./dist/src/common/i18n/index.d.ts",
-            "default": "./src/common/i18n/index.ts"
+            "types": "./dist/common/i18n/index.d.ts",
+            "import": "./dist/common/i18n/index.js"
         },
         "./assets/i18n": {
-            "types": "./dist/src/assets/i18n/index.d.ts",
-            "default": "./src/assets/i18n/index.ts"
+            "types": "./dist/assets/i18n/index.d.ts",
+            "import": "./dist/assets/i18n/index.js"
         },
         "./theme": {
-            "types": "./dist/src/common/theme/index.d.ts",
-            "default": "./src/common/theme/index.ts"
+            "types": "./dist/common/theme/index.d.ts",
+            "import": "./dist/common/theme/index.js"
         },
         "./components/layouts/font/font-context": {
-            "types": "./dist/src/common/font/font-context.d.ts",
-            "default": "./src/common/font/font-context.tsx"
+            "types": "./dist/common/font/font-context.d.ts",
+            "import": "./dist/common/font/font-context.js"
         },
         "./nbars": {
-            "types": "./dist/src/nbars/index.d.ts",
-            "default": "./src/nbars/index.ts"
+            "types": "./dist/nbars/index.d.ts",
+            "import": "./dist/nbars/index.js"
         },
         "./hooks": {
-            "types": "./dist/src/hooks/index.ts",
-            "default": "./src/hooks/index.ts"
-        }
+            "types": "./dist/hooks/index.d.ts",
+            "import": "./dist/hooks/index.js"
+        },
+        "./styles": "./dist/styles.css"
     },
     "scripts": {
-        "build": "tsc && tsc --emitDeclarationOnly",
+        "build": "tsup",
         "clean": "git clean -xdf .cache .turbo dist node_modules",
-        "dev": "tsc --watch",
+        "dev": "tsup --watch",
+        "prepublishOnly": "pnpm run build",
         "format": "prettier --check . --ignore-path ../../.gitignore",
         "lint": "eslint",
         "postui-add": "prettier src --write --list-different",
