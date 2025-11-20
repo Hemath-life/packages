@@ -1,0 +1,35 @@
+# Source files
+src/
+*.stories.tsx
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Config files
+tsconfig.json
+tsup.config.ts
+eslint.config.js
+components.json
+.eslintrc*
+.prettierrc*
+
+# Build artifacts
+.turbo/
+.cache/
+node_modules/
+storybook-static/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Storybook
+.storybook/
+stories/
+
+# Documentation
+README.md

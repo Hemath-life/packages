@@ -1,0 +1,42 @@
+import { defineConfig } from 'tsup';
+
+export default defineConfig({
+  entry: [
+    'src/index.ts',
+    'src/components/ui/index.ts',
+    'src/lib/index.ts',
+    'src/header/index.ts',
+    'src/layout/index.ts',
+    'src/dialogs/index.ts',
+    'src/forms/index.ts',
+    'src/empty/index.ts',
+    'src/loaders/index.ts',
+    'src/errors/index.ts',
+    'src/pages/index.ts',
+    'src/common/index.ts',
+    'src/common/i18n/index.ts',
+    'src/assets/i18n/index.ts',
+    'src/common/theme/index.ts',
+    'src/nbars/index.ts',
+    'src/hooks/index.ts',
+  ],
+  format: ['esm', 'cjs'],
+  dts: true,
+  sourcemap: true,
+  clean: true,
+  external: [
+    'react',
+    'react-dom',
+    'react/jsx-runtime',
+    '@tanstack/react-router',
+    'next-themes',
+    'tailwindcss',
+  ],
+  treeshake: true,
+  splitting: false,
+  minify: false,
+  bundle: false,
+  skipNodeModulesBundle: true,
+  outDir: 'dist',
+});
+
