@@ -21,7 +21,7 @@ export default defineConfig({
     'src/hooks/index.ts',
   ],
   format: ['esm', 'cjs'],
-  dts: true,
+  dts: false,
   sourcemap: true,
   clean: true,
   external: [

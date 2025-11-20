@@ -33,106 +33,89 @@
             "import": "./dist/index.js",
             "require": "./dist/index.cjs"
         },
-        "./components": {
-            "types": "./dist/components/index.d.ts",
-            "import": "./dist/components/index.js"
-        },
         "./components/ui": {
             "types": "./dist/components/ui/index.d.ts",
-            "import": "./dist/components/ui/index.js"
+            "import": "./dist/components/ui/index.js",
+            "require": "./dist/components/ui/index.cjs"
         },
         "./lib": {
             "types": "./dist/lib/index.d.ts",
-            "import": "./dist/lib/index.js"
-        },
-        "./components/*": {
-            "types": "./dist/components/*.d.ts",
-            "import": "./dist/components/*"
-        },
-        "./components/layouts/*": {
-            "types": "./dist/components/layouts/*.d.ts",
-            "import": "./dist/components/layouts/*"
-        },
-        "./components/layouts": {
-            "types": "./dist/components/layouts/index.d.ts",
-            "import": "./dist/components/layouts/index.js"
-        },
-        "./components/layout": {
-            "types": "./dist/components/layout/index.d.ts",
-            "import": "./dist/components/layout/index.js"
-        },
-        "./components/ui/*": {
-            "types": "./dist/components/ui/*.d.ts",
-            "import": "./dist/components/ui/*"
-        },
-        "./components/ui/custom/*": {
-            "types": "./dist/components/ui/custom/*.d.ts",
-            "import": "./dist/components/ui/custom/*"
+            "import": "./dist/lib/index.js",
+            "require": "./dist/lib/index.cjs"
         },
         "./header": {
             "types": "./dist/header/index.d.ts",
-            "import": "./dist/header/index.js"
+            "import": "./dist/header/index.js",
+            "require": "./dist/header/index.cjs"
         },
         "./layout": {
             "types": "./dist/layout/index.d.ts",
-            "import": "./dist/layout/index.js"
+            "import": "./dist/layout/index.js",
+            "require": "./dist/layout/index.cjs"
         },
         "./dialogs": {
             "types": "./dist/dialogs/index.d.ts",
-            "import": "./dist/dialogs/index.js"
+            "import": "./dist/dialogs/index.js",
+            "require": "./dist/dialogs/index.cjs"
         },
         "./forms": {
             "types": "./dist/forms/index.d.ts",
-            "import": "./dist/forms/index.js"
+            "import": "./dist/forms/index.js",
+            "require": "./dist/forms/index.cjs"
         },
         "./empty": {
             "types": "./dist/empty/index.d.ts",
-            "import": "./dist/empty/index.js"
+            "import": "./dist/empty/index.js",
+            "require": "./dist/empty/index.cjs"
         },
         "./loaders": {
             "types": "./dist/loaders/index.d.ts",
-            "import": "./dist/loaders/index.js"
+            "import": "./dist/loaders/index.js",
+            "require": "./dist/loaders/index.cjs"
         },
         "./errors": {
             "types": "./dist/errors/index.d.ts",
-            "import": "./dist/errors/index.js"
+            "import": "./dist/errors/index.js",
+            "require": "./dist/errors/index.cjs"
         },
         "./pages": {
             "types": "./dist/pages/index.d.ts",
-            "import": "./dist/pages/index.js"
+            "import": "./dist/pages/index.js",
+            "require": "./dist/pages/index.cjs"
         },
         "./common": {
             "types": "./dist/common/index.d.ts",
-            "import": "./dist/common/index.js"
+            "import": "./dist/common/index.js",
+            "require": "./dist/common/index.cjs"
         },
         "./common/i18n": {
             "types": "./dist/common/i18n/index.d.ts",
-            "import": "./dist/common/i18n/index.js"
+            "import": "./dist/common/i18n/index.js",
+            "require": "./dist/common/i18n/index.cjs"
         },
         "./assets/i18n": {
             "types": "./dist/assets/i18n/index.d.ts",
-            "import": "./dist/assets/i18n/index.js"
+            "import": "./dist/assets/i18n/index.js",
+            "require": "./dist/assets/i18n/index.cjs"
         },
         "./theme": {
             "types": "./dist/common/theme/index.d.ts",
-            "import": "./dist/common/theme/index.js"
-        },
-        "./components/layouts/font/font-context": {
-            "types": "./dist/common/font/font-context.d.ts",
-            "import": "./dist/common/font/font-context.js"
+            "import": "./dist/common/theme/index.js",
+            "require": "./dist/common/theme/index.cjs"
         },
         "./nbars": {
             "types": "./dist/nbars/index.d.ts",
-            "import": "./dist/nbars/index.js"
+            "import": "./dist/nbars/index.js",
+            "require": "./dist/nbars/index.cjs"
         },
         "./hooks": {
             "types": "./dist/hooks/index.d.ts",
-            "import": "./dist/hooks/index.js"
-        },
-        "./styles": "./dist/styles.css"
+            "import": "./dist/hooks/index.js",
+            "require": "./dist/hooks/index.cjs"
+        }
     },
     "scripts": {
-        "build": "tsup",
+        "build": "tsup && tsc --project tsconfig.build.json --emitDeclarationOnly --outDir dist",
         "clean": "git clean -xdf .cache .turbo dist node_modules",
         "dev": "tsup --watch",
         "prepublishOnly": "pnpm run build",
